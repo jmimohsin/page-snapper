@@ -1,0 +1,32 @@
+{
+  "manifest_version": 3,
+  "name": "Page Snapper",
+  "version": "1.2.5",
+  "description": "Save a long page as a PNG or extract an HTML table as CSV.",
+  "permissions": ["activeTab", "scripting"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icon-16.png",
+      "32": "icon-32.png",
+      "48": "icon-48.png",
+      "128": "icon.png"
+    }
+  },
+  "icons": {
+    "16": "icon-16.png",
+    "32": "icon-32.png",
+    "48": "icon-48.png",
+    "128": "icon.png"
+  },
+  "background": {
+    "service_worker": "handoff-background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://coders-hub.com/tools/*", "https://www.coders-hub.com/tools/*"],
+      "js": ["handoff-content.js"],
+      "run_at": "document_start"
+    }
+  ]
+}

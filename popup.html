@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Page Snapper</title>
+    <link rel="stylesheet" href="popup.css" />
+    <link rel="stylesheet" href="theme.css" />
+  </head>
+  <body>
+    <header class="hdr">
+      <div class="hdr-left">
+        <img class="hdr-icon" src="icon-48.png" width="26" height="26" alt="" />
+        <div>
+          <h1>Page Snapper</h1>
+          <p class="sub">Full page PNG &amp; CSV</p>
+        </div>
+      </div>
+      <a
+        class="support-btn"
+        href="https://coders-hub.com/support"
+        target="_blank"
+        rel="noopener noreferrer"
+        >Support</a
+      >
+    </header>
+
+    <section class="card">
+      <h2>Full-Page Screenshot</h2>
+      <div class="row">
+        <button id="captureFullBtn" class="btn primary">Capture Full Page PNG</button>
+      </div>
+      <p id="snapStatus" class="muted">
+        Auto-scrolls and stitches visible viewport frames cleanly.
+      </p>
+      <div id="previewBox" hidden class="mt">
+        <img id="previewImg" alt="Full page preview" />
+        <div class="row mt">
+          <a id="downloadPng" class="btn" download="full-page.png">Download PNG</a>
+          <button id="openImageEditor" class="btn link">Annotate / Crop</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="section-head">
+        <h2>HTML Table-to-CSV Snapper</h2>
+        <button id="scanTablesBtn" class="btn sm">Scan Tables</button>
+      </div>
+      <div id="tableList" class="table-list muted">
+        Click "Scan Tables" to extract HTML tables as CSV.
+      </div>
+    </section>
+
+    <footer class="ext-footer">
+      <div class="footer-links">
+        <a
+          class="footer-link"
+          href="https://coders-hub.com/tools/pdf/xlsx-studio"
+          target="_blank"
+          rel="noopener noreferrer"
+          >XLSX Studio</a
+        >
+        <a
+          class="footer-link"
+          href="https://coders-hub.com/tools/images/image-editor"
+          target="_blank"
+          rel="noopener noreferrer"
+          >Image Editor</a
+        >
+      </div>
+      <a class="footer-all" href="https://coders-hub.com" target="_blank" rel="noopener noreferrer"
+        >All tools</a
+      >
+    </footer>
+
+    <script src="handoff-popup.js"></script>
+    <script src="popup.js"></script>
+  </body>
+</html>
