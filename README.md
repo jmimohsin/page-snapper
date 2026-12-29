@@ -2,7 +2,17 @@
 
 Save a scrolling page as a single PNG or take the rows of an HTML table straight into a spreadsheet.
 
-**Install** &nbsp; [Chrome Web Store](https://chromewebstore.google.com/detail/page-snapper/kaglggndebmnkdcodbjekfkiignehfad) · [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/mcdppclobligghbfkdjaaacekmibcijk) · [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/page-snapper1/) · [Coders Hub guide](https://coders-hub.com/extensions/page-snapper)
+## Install Page Snapper
+
+Choose your browser to open its official store and confirm the installation.
+
+| **[Add to Chrome](https://chromewebstore.google.com/detail/page-snapper/kaglggndebmnkdcodbjekfkiignehfad)** | **[Get for Edge](https://microsoftedge.microsoft.com/addons/detail/mcdppclobligghbfkdjaaacekmibcijk)** | **[Add to Firefox](https://addons.mozilla.org/en-US/firefox/addon/page-snapper1/)** |
+| :---: | :---: | :---: |
+| Chrome Web Store | Microsoft Edge Add-ons | Firefox Add-ons |
+
+**Try it now.** Pin the extension to your toolbar for quick access. Open a page with a table, choose **Scan Tables** and select **Copy CSV** to try your first export.
+
+[View the extension guide on Coders Hub](https://coders-hub.com/extensions/page-snapper)
 
 ![A stock report and a detected nine-row table ready for CSV export](assets/chrome-store/screenshot-1280x800.png)
 
@@ -30,12 +40,16 @@ The scan covers the first 12 visible HTML `<table>` elements. A chart, screensho
 
 ## Test from source
 
-In Chrome, enable Developer mode on the extensions page and choose **Load unpacked**. Select the folder containing [manifest.json](manifest.json). Try a long page with a small HTML table. Compare the bottom of the PNG to the last section and the CSV row count to the original table.
+In Chrome, enable Developer mode on the extensions page and choose **Load unpacked**. Select the folder containing `manifest.json`. Try a long page with a small HTML table. Compare the bottom of the PNG to the last section and the CSV row count to the original table.
 
-## Store artwork
+[Store artwork](./assets/chrome-store) includes the screenshot and promotional tile. The screenshot uses sample data.
 
-[Popup screenshot · 1280 × 800](assets/chrome-store/screenshot-1280x800.png) · [Promotional tile · 440 × 280](assets/chrome-store/promo-440x280.png)
+## Support the extension
 
-The screenshot shows the extension popup rendered with sample data on an illustrative page.
+If this extension saves you time, a star on GitHub or a review in your browser’s store helps others find it.
 
-[Report an issue](https://github.com/jmimohsin/page-snapper/issues) · [Support Coders Hub](https://coders-hub.com/support)
+**[☕ Buy me a coffee](https://buymeacoffee.com/coders_hub)** · [Report an issue](https://github.com/jmimohsin/page-snapper/issues) · [Support Coders Hub](https://coders-hub.com/support)
+
+---
+
+Built with ❤️ by [Coders Hub](https://coders-hub.com/)
