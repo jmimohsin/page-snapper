@@ -6,7 +6,7 @@ Save a scrolling page as a single PNG or take the rows of an HTML table straight
 
 Choose your browser to open its official store and confirm the installation.
 
-| **[Add to Chrome](https://chromewebstore.google.com/detail/page-snapper/kaglggndebmnkdcodbjekfkiignehfad)** | **[Get for Edge](https://microsoftedge.microsoft.com/addons/detail/mcdppclobligghbfkdjaaacekmibcijk)** | **[Add to Firefox](https://addons.mozilla.org/en-US/firefox/addon/page-snapper1/)** |
+| **[Add to Chrome](https://chromewebstore.google.com/detail/page-snapper/kaglggndebmnkdcodbjekfkiignehfad)** | **[Get for Edge](https://microsoftedge.microsoft.com/addons/detail/mcdppclobligghbfkdjaaacekmibcijk)** | **[Add to Firefox](https://addons.mozilla.org/en-US/firefox/addon/page-snapper-screenshot/)** |
 | :---: | :---: | :---: |
 | Chrome Web Store | Microsoft Edge Add-ons | Firefox Add-ons |
 
